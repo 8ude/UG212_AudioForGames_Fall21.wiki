@@ -2,12 +2,14 @@
 
 ### SFX:
 
+[The Audio For Digital Games Resources](https://drive.google.com/drive/folders/0B5Hp6XEIB3GidGdleXRBbDFWamc?resourcekey=0-CgoGAbWmlXOXL6p74OyFGg&usp=sharing)
+
 [Freesound](https://freesound.org/)
 
 [FreeToUseSounds - they have quite a few $0-cost libraries available](https://www.freetousesounds.com/free-sound-effects-and-free-sound-libraries/)
 
 
-VST effects:
+### VST effects:
 
 [Valhalla](https://valhalladsp.com/) - check out Freq Echo and Supermassive.  Both are free, I use them all the time.
 
@@ -22,7 +24,7 @@ also, that website has a great round up with [dozens more free plugins](https://
 [OTT](https://splice.com/plugins/3788-ott-vst-au-by-xfer-records) - This is as aggressive as dynamic range compression gets.  It can transform sounds dramatically.  Very useful in Sound Effect design.
 
 
-VST instruments:
+### VST instruments:
 
 Tal Synth
 
