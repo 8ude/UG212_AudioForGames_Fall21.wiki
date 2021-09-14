@@ -2,6 +2,10 @@
 
 ### [Lecture 1: Intro and Class Overview](https://nyu.zoom.us/rec/share/IPZ7s2CSYl9P8Nee9_2Cf0EQJk_rE5xiee4EMIeHSjSN1662OkOI25fDxWiNK44y.sCxdbtA17Y5k7RL2)
 
+### [Lecture 2: Sound and Scene](https://nyu.zoom.us/rec/share/tdwLD6KA9ke0Df8XLRMB0Guidg__8LjTkEIAPp0_mbSomThpoB-HjVR3E9zhAux2.nmHOgWwSoX-54hHK)
+
+**[Lecture 2 - Reaper Portion Only](https://drive.google.com/file/d/1zCh8QiOpKsnBz_63W_7ui2hgEOVe96AH/view?usp=sharing)**
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
