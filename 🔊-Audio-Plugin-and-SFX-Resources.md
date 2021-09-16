@@ -30,10 +30,12 @@ Tal Synth
 
 Grace
 
-VCV Rack
+[VCV Rack](https://vcvrack.com/)
 
-Helm
+[Helm](https://tytel.org/helm/)
 
-Virta
+[Vital](https://vital.audio/)
 
 [Ribs](https://hvoyaaudio.itch.io/ribs)
+
+[DSK Instruments](https://www.dskmusic.com/category/vsti-all/)
