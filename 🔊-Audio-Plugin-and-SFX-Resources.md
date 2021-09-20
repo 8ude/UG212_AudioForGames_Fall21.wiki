@@ -26,16 +26,28 @@ also, that website has a great round up with [dozens more free plugins](https://
 
 ### VST instruments:
 
-Tal Synth
+**Free Options**
 
-Grace
+[TAL Noisemaker](https://tal-software.com/products/tal-noisemaker) - A good subtractive synth that's a bit retro in it's design. 
 
-[VCV Rack](https://vcvrack.com/)
+[Grace](https://www.onesmallclue.com/) - A great sampler, but I believe it's Windows Only 😞 
 
-[Helm](https://tytel.org/helm/)
+[VCV Rack](https://vcvrack.com/) - Thousands of dollars of modular hardware is virtually yours for free.  Lots of community-made content.  I believe there's a plugin version but it works best as a standalone
 
-[Vital](https://vital.audio/)
+[Helm](https://tytel.org/helm/) - A subtractive synth with some FM and modular capabilities.  We will look at this in class.
 
-[Ribs](https://hvoyaaudio.itch.io/ribs)
+[Dexed](https://asb2m10.github.io/dexed/) - an FM synth modeled after the Yamaha DX7.  Difficult to learn but has a load of presets.  Late 80's-early 90s vibe.
 
-[DSK Instruments](https://www.dskmusic.com/category/vsti-all/)
+[Vital](https://vital.audio/) - a free wavetable synthesizer by the creator of Helm.  Lots of features and a well-designed UI. Comparable to Serum or Massive.  
+
+[Ribs](https://hvoyaaudio.itch.io/ribs) - a fun granular effect, not quite the same as an instrument-style granular synth, but has similar functionality
+
+[Spitfire Labs](https://labs.spitfireaudio.com/#type=&search=&new=true) - unique sampled instruments and effects.  The same company has an inexpensive orchestral library available as well.
+
+[Bespoke](https://www.bespokesynth.com/) - a unique patcher-style synthesizer by a developer at Harmonix Games.
+
+**Paid Options**
+
+[DSK Instruments](https://www.dskmusic.com/category/vsti-all/) - Lots of things to choose from
+
+[The Mangle](http://sound-guru.com/software/mangle/) - an inexpensive granular synth (~$30) that happens to be one of the best ones available
