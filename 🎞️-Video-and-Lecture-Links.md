@@ -6,6 +6,8 @@
 
 **[Lecture 2 - Reaper Portion Only](https://drive.google.com/file/d/1zCh8QiOpKsnBz_63W_7ui2hgEOVe96AH/view?usp=sharing)**
 
+### [Lecture 3: Synthesis](https://nyu.zoom.us/rec/share/ZGOgwJze1LWIbChFwOmVLl3Ppx8vFgiCes-H67_olvz_3TFpoDH-5PNUmodZtyi8.RWNHukCrsKP37sgJ)
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
