@@ -6,7 +6,9 @@
 
 **[Lecture 2 - Reaper Portion Only](https://drive.google.com/file/d/1zCh8QiOpKsnBz_63W_7ui2hgEOVe96AH/view?usp=sharing)**
 
-### [Lecture 3: Synthesis](https://nyu.zoom.us/rec/share/ZGOgwJze1LWIbChFwOmVLl3Ppx8vFgiCes-H67_olvz_3TFpoDH-5PNUmodZtyi8.RWNHukCrsKP37sgJ)
+### [Lecture 3: Synthesis; Zoom Link](https://nyu.zoom.us/rec/share/ZGOgwJze1LWIbChFwOmVLl3Ppx8vFgiCes-H67_olvz_3TFpoDH-5PNUmodZtyi8.RWNHukCrsKP37sgJ)
+
+### [Lecture 3: Synthesis; Drive Link](https://drive.google.com/drive/folders/1Hx-dSWDt1-d5vHdTK3o1LJ9RRB26YXXP?usp=sharing)
 
 ## Links to Lecture Slides:
 
