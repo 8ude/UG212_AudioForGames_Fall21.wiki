@@ -8,6 +8,13 @@
 
 [FreeToUseSounds - they have quite a few $0-cost libraries available](https://www.freetousesounds.com/free-sound-effects-and-free-sound-libraries/)
 
+### Standalone Tools:
+
+[Chiptone](https://sfbgames.itch.io/chiptone) - A spiritual successor to BFXR, quick way to make retro-style sound effects.
+
+[SFXR](https://sfxr.me/) - Based on SFXR/BFXR, but ported to javascript so it runs in a browser.
+
+[Bespoke](https://www.bespokesynth.com/) - a unique patcher-style synthesizer by a developer at Harmonix Games.
 
 ### VST effects:
 
@@ -43,8 +50,6 @@ also, that website has a great round up with [dozens more free plugins](https://
 [Ribs](https://hvoyaaudio.itch.io/ribs) - a fun granular effect, not quite the same as an instrument-style granular synth, but has similar functionality
 
 [Spitfire Labs](https://labs.spitfireaudio.com/#type=&search=&new=true) - unique sampled instruments and effects.  The same company has an inexpensive orchestral library available as well.
-
-[Bespoke](https://www.bespokesynth.com/) - a unique patcher-style synthesizer by a developer at Harmonix Games.
 
 **Paid Options**
 
