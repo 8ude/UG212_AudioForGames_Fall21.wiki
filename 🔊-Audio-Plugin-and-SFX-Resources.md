@@ -8,6 +8,10 @@
 
 [FreeToUseSounds - they have quite a few $0-cost libraries available](https://www.freetousesounds.com/free-sound-effects-and-free-sound-libraries/)
 
+### Reaper Tools:
+
+[SWS Extension](https://www.sws-extension.org/) - This is great if you intend to use Reaper after this class. It adds a lot of useful actions and scripts.
+
 ### Standalone Tools:
 
 [Chiptone](https://sfbgames.itch.io/chiptone) - A spiritual successor to BFXR, quick way to make retro-style sound effects.
