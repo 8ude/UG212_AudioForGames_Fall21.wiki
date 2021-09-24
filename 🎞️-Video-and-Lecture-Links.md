@@ -10,6 +10,8 @@
 
 ### [Lecture 3: Synthesis; Drive Link](https://drive.google.com/drive/folders/1Hx-dSWDt1-d5vHdTK3o1LJ9RRB26YXXP?usp=sharing)
 
+### [Week 3 Lab: Synthesis and Reaper Video Setup (Zoom)](https://nyu.zoom.us/rec/share/A-psmuwoq99eBoaRGvuZn9IF1wXIBej6itiMK66O7NFldVa9Uyq1KQioV8_BzYe7.q7CvNGomd3V6EeBa)
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
