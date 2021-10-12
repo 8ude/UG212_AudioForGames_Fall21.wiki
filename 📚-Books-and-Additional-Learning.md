@@ -13,7 +13,10 @@ Lots of interesting information on classic hardware and audio limitations + inno
 
 Demers, Joanna - Listening Through the Noise
 
-## Online tutorials
+## Online tutorials and references
 
 [Akash Thakkar's Youtube channel](https://www.youtube.com/channel/UCr1pdADQRWMks2checkZxBA) 
 Reaper for Game Audio is a great series.
+
+[Breakdown of Unity's Audio Settings](https://medium.com/double-shot-audio/understanding-audio-compression-settings-in-unity-e879a821023f)
+Made Indrayana has a thorough explaination of some of Unity's often-overlooked audio settings, and the consequences they can have as your game scales up
