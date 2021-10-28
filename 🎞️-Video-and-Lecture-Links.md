@@ -14,6 +14,8 @@
 
 ### [Week 3 Lab: Drive Link](https://drive.google.com/drive/folders/1z2Y27BdOQ_7yZ7hfuXp5Jw4tit02AI5G?usp=sharing)
 
+### [Week 8 Lab: Creating Event Emitters With FMOD And Unity (Zoom)](https://nyu.zoom.us/rec/share/NKnlITaPIumSWPrIhj5hY0Eiime-COFR17TKbUk5Xjqw8Wo91xo_oeMyhOFkYMYP.jX-jYrrgkzXGN4Vm)
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
