@@ -1,1 +1,1 @@
-# [Handy Guide for setting up the software](https://docs.google.com/document/d/1ifTZvkEMYmig998efhLC7vzPtUFwqb4a6ijjqu1BibM/edit?usp=sharing
+# [Handy Guide for setting up the software](https://docs.google.com/document/d/1ifTZvkEMYmig998efhLC7vzPtUFwqb4a6ijjqu1BibM/edit?usp=sharing)
