@@ -16,6 +16,8 @@
 
 ### [Week 8 Lab: Creating Event Emitters With FMOD And Unity (Zoom)](https://nyu.zoom.us/rec/share/NKnlITaPIumSWPrIhj5hY0Eiime-COFR17TKbUk5Xjqw8Wo91xo_oeMyhOFkYMYP.jX-jYrrgkzXGN4Vm)
 
+### [Week 10 Lab: Working With Steam Audio, FMOD and Unity (Zoom)](https://nyu.zoom.us/rec/share/EKA4W-s7waimRHnHoE3n1GEGP2qGVegEw8i5eHXGwWP9O0kt0DbOaqy88YMZM8-C.uselh7uNyHi-L6kT)
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
