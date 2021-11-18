@@ -18,6 +18,8 @@
 
 ### [Week 10 Lab: Working With Steam Audio, FMOD and Unity (Zoom)](https://nyu.zoom.us/rec/share/EKA4W-s7waimRHnHoE3n1GEGP2qGVegEw8i5eHXGwWP9O0kt0DbOaqy88YMZM8-C.uselh7uNyHi-L6kT)
 
+### [Week 11 Lab: Introducing Final Project, talking about Music Making](https://nyu.zoom.us/rec/share/Mmbdj0ynpNi7LuzhPTh_kiWT7IAv-MsFC1n8AvW5_m_kvenUXCss1lD7v4wx2YZl.IWi8rAQ17yenI5fY)
+
 ## Links to Lecture Slides:
 
 ### [Lecture 2: Storytelling and Sound](https://docs.google.com/presentation/d/1rAL4aToFkoxDBCZSfPTP3MKEJ1YyNzcqjeUi0fiUa3k/edit?usp=sharing)
