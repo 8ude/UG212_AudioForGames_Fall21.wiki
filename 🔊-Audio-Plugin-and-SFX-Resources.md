@@ -55,6 +55,8 @@ also, that website has a great round up with [dozens more free plugins](https://
 
 [Spitfire Labs](https://labs.spitfireaudio.com/#type=&search=&new=true) - unique sampled instruments and effects.  The same company has an inexpensive orchestral library available as well.
 
+[Independence Sampler](https://www.magix.com/us/free-download/independence-free-sampler-software/)
+
 **Paid Options**
 
 [DSK Instruments](https://www.dskmusic.com/category/vsti-all/) - Lots of things to choose from
